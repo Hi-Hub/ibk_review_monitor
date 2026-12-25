@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 03:01:19",
+  "generated_at": "2026-12-25 02:54:24",
   "summary": {
     "channels": [
       "안드로이드개인",
@@ -14,6 +14,22 @@
       "IOS글로벌"
     ],
     "dates": [
+      {
+        "date": "12월 23일",
+        "counts": {
+          "안드로이드개인": 4,
+          "IOS개인": 1,
+          "안드로이드기업": 0,
+          "IOS기업": 0,
+          "안드로이드알림": 0,
+          "IOS알림": 0,
+          "안드로이드미니": 0,
+          "IOS미니": 0,
+          "안드로이드글로벌": 0,
+          "IOS글로벌": 0
+        },
+        "total": 5
+      },
       {
         "date": "12월 22일",
         "counts": {
@@ -687,25 +703,9 @@
         "total": 1
       },
       {
-        "date": "11월 03일",
-        "counts": {
-          "안드로이드개인": 2,
-          "IOS개인": 0,
-          "안드로이드기업": 0,
-          "IOS기업": 0,
-          "안드로이드알림": 0,
-          "IOS알림": 0,
-          "안드로이드미니": 0,
-          "IOS미니": 0,
-          "안드로이드글로벌": 0,
-          "IOS글로벌": 0
-        },
-        "total": 2
-      },
-      {
         "date": "11월 02일",
         "counts": {
-          "안드로이드개인": 2,
+          "안드로이드개인": 0,
           "IOS개인": 1,
           "안드로이드기업": 1,
           "IOS기업": 0,
@@ -716,7 +716,7 @@
           "안드로이드글로벌": 0,
           "IOS글로벌": 0
         },
-        "total": 4
+        "total": 2
       },
       {
         "date": "11월 01일",
@@ -9649,7 +9649,7 @@
     ],
     "channel_totals": {
       "안드로이드개인": 76,
-      "IOS개인": 240,
+      "IOS개인": 241,
       "안드로이드기업": 117,
       "IOS기업": 103,
       "안드로이드알림": 107,
@@ -9659,7 +9659,7 @@
       "안드로이드글로벌": 16,
       "IOS글로벌": 7
     },
-    "grand_total": 879
+    "grand_total": 880
   },
   "channels": [
     {
@@ -9668,8 +9668,44 @@
       "platform": "Android",
       "error": null,
       "total": 76,
-      "new_count": 0,
+      "new_count": 4,
       "reviews": [
+        {
+          "date_disp": "12월 23일",
+          "date_sort": "2026-12-23 14:09:10",
+          "rating": 1,
+          "author": "샘숭페이",
+          "content": "진짜 쓰레기같앱 아니 카드알림 해지메뉴 아득바득 안보이게 해놨네 ㅋ대단하다",
+          "category": "기타",
+          "is_new": true
+        },
+        {
+          "date_disp": "12월 23일",
+          "date_sort": "2026-12-23 08:17:13",
+          "rating": 1,
+          "author": "NAMIL KIM",
+          "content": "알람을 왜 뒷자리를 마스킹하나요? 뒷자리로 구분해야 하는데 알수가 없잖아요. 왜 변경했는지 이해가 안되내요",
+          "category": "기타",
+          "is_new": true
+        },
+        {
+          "date_disp": "12월 23일",
+          "date_sort": "2026-12-23 05:46:09",
+          "rating": 1,
+          "author": "김동규",
+          "content": "왠만하면 이딴거 안쓰는데 역대급 쓰레기어플",
+          "category": "기타",
+          "is_new": true
+        },
+        {
+          "date_disp": "12월 23일",
+          "date_sort": "2026-12-23 05:30:09",
+          "rating": 1,
+          "author": "Jung정수일",
+          "content": "초기 로그인이 원활하지 않아요",
+          "category": "로그인",
+          "is_new": true
+        },
         {
           "date_disp": "12월 21일",
           "date_sort": "2026-12-21 01:27:54",
@@ -10317,42 +10353,6 @@
           "content": "신분증 촬영한다고 카메라 실행되면 앱 뻗음.... 적금 예치 못하는 중...",
           "category": "신분증인식",
           "is_new": false
-        },
-        {
-          "date_disp": "11월 03일",
-          "date_sort": "2026-11-03 23:20:29",
-          "rating": 1,
-          "author": "ICK SOON SHIN",
-          "content": "이자너무 낮음",
-          "category": "기타",
-          "is_new": false
-        },
-        {
-          "date_disp": "11월 03일",
-          "date_sort": "2026-11-03 11:23:32",
-          "rating": 1,
-          "author": "Narea Hanl",
-          "content": "업데이트 후 접속 안됨",
-          "category": "업데이트 불만",
-          "is_new": false
-        },
-        {
-          "date_disp": "11월 02일",
-          "date_sort": "2026-11-02 17:19:19",
-          "rating": 1,
-          "author": "강건우",
-          "content": "실행이안돼잖아",
-          "category": "기타",
-          "is_new": false
-        },
-        {
-          "date_disp": "11월 02일",
-          "date_sort": "2026-11-02 13:49:46",
-          "rating": 1,
-          "author": "*가연",
-          "content": "로그인 안됨 공인인증서 발급도 어려움 진행하다가 멈추면 다시 처음으로 돌아감",
-          "category": "로그인",
-          "is_new": false
         }
       ]
     },
@@ -10361,9 +10361,18 @@
       "app_label": "i-ONE Bank 개인고객용",
       "platform": "iOS",
       "error": null,
-      "total": 240,
+      "total": 241,
       "new_count": 1,
       "reviews": [
+        {
+          "date_disp": "12월 23일",
+          "date_sort": "2026-12-23 01:56:44",
+          "rating": 1,
+          "author": "Loveksr",
+          "content": "[며칠전부터 안열림] 계속 뒤로가기를 누르고 다시 이용하라는건 뭐야……",
+          "category": "기타",
+          "is_new": true
+        },
         {
           "date_disp": "12월 22일",
           "date_sort": "2026-12-22 03:23:06",
@@ -10371,7 +10380,7 @@
           "author": "마마나엥",
           "content": "[어플 없어진거에요??] 왜 들어가지지도 않고 계속 로딩중으로만 뜨는겁니까 공지도 없고 갑자기 로그인 풀리고",
           "category": "로그인",
-          "is_new": true
+          "is_new": false
         },
         {
           "date_disp": "12월 18일",
@@ -12532,7 +12541,7 @@
       "platform": "Android",
       "error": null,
       "total": 117,
-      "new_count": 1,
+      "new_count": 0,
       "reviews": [
         {
           "date_disp": "12월 22일",
@@ -12541,7 +12550,7 @@
           "author": "이창엽",
           "content": "민증사진하닌 인식못하는 쓰레기시스템 무한반복도돌이표",
           "category": "기타",
-          "is_new": true
+          "is_new": false
         },
         {
           "date_disp": "12월 18일",
@@ -13595,7 +13604,7 @@
       "platform": "iOS",
       "error": null,
       "total": 103,
-      "new_count": 1,
+      "new_count": 0,
       "reviews": [
         {
           "date_disp": "12월 21일",
@@ -13604,7 +13613,7 @@
           "author": "pertz11",
           "content": "[금융인증서 로그인 인됨] 금융인증서 로그인 인됨",
           "category": "로그인",
-          "is_new": true
+          "is_new": false
         },
         {
           "date_disp": "12월 20일",
